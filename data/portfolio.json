@@ -1,0 +1,34 @@
+[
+  {
+    "symbol": "AAPL",
+    "sector": "Technology",
+    "quantity": 13,
+    "purchase_price": 1202.57,
+    "total_invested": 15633.41,
+    "purchase_date": "2022-03-12"
+  },
+  {
+    "symbol": "MSFT",
+    "sector": "Technology",
+    "quantity": 10,
+    "purchase_price": 310.00,
+    "total_invested": 3100.00,
+    "purchase_date": "2023-01-15"
+  },
+  {
+    "symbol": "JNJ",
+    "sector": "Healthcare",
+    "quantity": 25,
+    "purchase_price": 160.00,
+    "total_invested": 4000.00,
+    "purchase_date": "2022-11-03"
+  },
+  {
+    "symbol": "XOM",
+    "sector": "Energy",
+    "quantity": 20,
+    "purchase_price": 105.50,
+    "total_invested": 2110.00,
+    "purchase_date": "2023-06-20"
+  }
+]
